@@ -1,0 +1,31 @@
+[project]
+name = "duy-binh-survival-shooter"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "DYBInh2k5", email = "binh.vd01500@sinhvien.hoasen.edu.vn" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pygame-ce>=2.5.8",
+    "pygbag>=0.9.3",
+]
+
+[project.scripts]
+duy-binh-survival-shooter = "duy_binh_survival_shooter:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["BLE001", "S110"]
